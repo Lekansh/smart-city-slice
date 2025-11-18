@@ -1,0 +1,7 @@
+# Node and Python artifacts
+node_modules
+.vscode
+__pycache__
+.venv
+.DS_Store
+
